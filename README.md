@@ -63,12 +63,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📄 RAG-парсер документов</h3>
-      <p>Сервис парсинга PDF, DOCX, XLSX, CSV, HTML и TXT/MD в Markdown с гибридным чанкингом для RAG.
-      REST API на FastAPI, интерфейс на Streamlit, 8 форматов, тесты.</p>
+      <h3>📄 BEAR RAG — RAG-платформа</h3>
+      <p>End-to-end RAG: 17 форматов, чанкинг с таблицами и breadcrumb, гибридный поиск
+      dense + sparse с RRF и реранком, FastAPI + worker и Streamlit-стенд с диагностикой.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+        <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant">
         <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
       </p>
       <a href="https://github.com/tema-coder/RAG_VERSION_1"><b>Смотреть проект →</b></a>
