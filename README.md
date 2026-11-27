@@ -64,7 +64,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📄 RAG-парсер документов</h3>
-      <p>Сервис парсинга PDF, DOCX, XLSX, CSV и HTML в Markdown с гибридным чанкингом для RAG.
+      <p>Сервис парсинга PDF, DOCX, XLSX, CSV, HTML и TXT/MD в Markdown с гибридным чанкингом для RAG.
       REST API на FastAPI, интерфейс на Streamlit, 8 форматов, тесты.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
