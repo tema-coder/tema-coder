@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Artemi — ML Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="name" x1="80" y1="120" x2="560" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0891B2"/>
+      <stop offset="0.55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#C026D3"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientTransform="translate(1080 20) rotate(125) scale(430 330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientTransform="translate(160 320) rotate(-40) scale(500 380)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#0F172A" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <rect width="1280" height="320" fill="url(#glowCyan)"/>
+  <rect width="1280" height="320" fill="url(#glowViolet)"/>
+
+  <circle cx="1140" cy="292" r="150" stroke="#0891B2" stroke-opacity="0.14"/>
+  <circle cx="1140" cy="292" r="196" stroke="#C026D3" stroke-opacity="0.10"/>
+  <circle cx="1240" cy="64" r="4" fill="#0891B2" fill-opacity="0.7"/>
+  <circle cx="1208" cy="96" r="2.5" fill="#C026D3" fill-opacity="0.7"/>
+  <circle cx="1004" cy="52" r="2" fill="#6366F1" fill-opacity="0.8"/>
+
+  <text x="80" y="96" fill="#0E7490" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4.5">ML ENGINEER · CLASSIC ML / NLP / CV</text>
+
+  <text x="76" y="192" fill="url(#name)" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="700">Artemi</text>
+
+  <text x="82" y="234" fill="#475569" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="1">@tema-coder</text>
+
+  <rect x="80" y="258" width="180" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <rect x="856" y="84" width="344" height="152" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.5"/>
+  <circle cx="884" cy="112" r="5" fill="#EF4444"/>
+  <circle cx="902" cy="112" r="5" fill="#F59E0B"/>
+  <circle cx="920" cy="112" r="5" fill="#10B981"/>
+
+  <text x="884" y="148" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="15">$ whoami</text>
+  <text x="884" y="174" fill="#0E7490" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="16" font-weight="600">ml_engineer</text>
+  <text x="884" y="202" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="15">$ focus</text>
+  <text x="884" y="226" fill="#6D28D9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="15">classic_ml · nlp · cv</text>
+</svg>
